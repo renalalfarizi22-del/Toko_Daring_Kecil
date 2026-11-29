@@ -1,0 +1,43 @@
+# Environment & rahasia
+.env
+.env.*
+!.env.example
+
+# Basis data SQLite
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+database/*.sqlite*
+
+# Dependensi
+vendor/
+node_modules/
+
+# Kunci kriptografi, sertifikat & file backup
+*.key
+*.pem
+storage/*.key
+*.bak
+*.backup
+*.sql
+*.tar
+*.tar.gz
+*.gz.enc
+*.enc
+backups/
+
+# Cache, log & hasil build/test
+storage/logs/*.log
+.phpunit.result.cache
+/public/build
+/public/hot
+
+# OS & editor
+.DS_Store
+Thumbs.db
+
+# Dokumentasi internal & laporan PDF (dikecualikan sesuai permintaan)
+docs/
+*.pdf
