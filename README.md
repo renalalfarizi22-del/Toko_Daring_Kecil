@@ -180,9 +180,3 @@ Saat memindahkan aplikasi ke VM produksi (konfigurasi Nginx, HTTPS self-signed, 
 5. Arahkan `root` Nginx ke direktori `secure/public`, jalankan PHP-FPM sebagai akun layanan non-root (`appsvc`), dan batasi izin akses `.env` serta berkas database SQLite (`chmod 600` untuk `.env` dan izin non-world-readable untuk berkas SQLite).
 
 ---
-
-## 8. Referensi Dokumentasi Proyek
-
-- [PRD_TokoAman_230170042.md](PRD_TokoAman_230170042.md) — Spesifikasi kebutuhan fungsional dan 10 syarat keamanan.
-- [docs/WEB_ARCHITECTURE.md](docs/WEB_ARCHITECTURE.md) — Arsitektur web, skema SQLite, dan peta route.
-- [docs/TICKETS.md](docs/TICKETS.md) — Indeks 12 ticket pengembangan web (`WEB-01` – `WEB-12`).
