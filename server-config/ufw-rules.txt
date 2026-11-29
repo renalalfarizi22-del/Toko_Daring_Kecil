@@ -1,0 +1,6 @@
+# Aturan UFW TokoAman (default deny incoming)
+ufw default deny incoming
+ufw default allow outgoing
+ufw allow from 192.168.42.1 to 192.168.42.128 port 22 proto tcp
+ufw allow 443/tcp
+ufw enable
